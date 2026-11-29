@@ -1,11 +1,10 @@
 # DE-06 — Lakehouse medalhão (sandbox educacional)
 
+> Charter DE-06 do portfólio Alex-Defender (`trilhas/esteira-projetos/charters-completos-83.md`). Execução pública de aprendizagem; sem afiliação oficial com as fontes citadas.
+
 Esqueleto versionado bronze → prata → ouro com 3 ingestores a partir de
 fontes públicas licenciadas, contratos fail-closed e bateria de testes.
-Sandbox local: sem produção, sem PII, sem dado não-público.
-
-Derivado do charter DE-06 (projeto de aprendizagem, sem afiliação oficial
-com as fontes citadas). Status: experimento educacional, não produto.
+Sandbox local: sem produção, sem PII, sem dado não-público. Status: experimento educacional, não produto.
 
 ## Fontes (3, públicas)
 
