@@ -1,0 +1,12 @@
+{
+  "camada": "ouro",
+  "modo": "fail-closed",
+  "descricao": "Agregados por particao derivados SOMENTE da prata valida.",
+  "tabelas": {
+    "agg_particao": {
+      "requeridos": ["tabela", "particao", "n_linhas", "metricas", "seed", "hash_origem"],
+      "regras": {"n_linhas": {"min": 1}},
+      "nulos_proibidos": ["tabela", "particao", "n_linhas", "metricas", "hash_origem"]
+    }
+  }
+}

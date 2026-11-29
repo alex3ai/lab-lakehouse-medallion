@@ -1,0 +1,22 @@
+{
+  "camada": "bronze",
+  "modo": "fail-closed",
+  "descricao": "Raw + metadados. Rejeita campo ausente/tipo errado/particao invalida. Nulo e duplicata PERMITIDOS aqui (quarentena na prata).",
+  "tabelas": {
+    "nyc_tlc": {
+      "requeridos": ["tpep_pickup_datetime", "tpep_dropoff_datetime", "trip_distance", "fare_amount", "particao", "fonte", "ingerido_em", "hash_linha", "seed"],
+      "tipos": {"trip_distance": "number", "fare_amount": "number"},
+      "particao_regex": "^[0-9]{4}-[0-9]{2}$"
+    },
+    "eia": {
+      "requeridos": ["period", "respondent", "fueltype", "megawatthours", "particao", "fonte", "ingerido_em", "hash_linha", "seed"],
+      "tipos": {"megawatthours": "number"},
+      "particao_regex": "^[0-9]{4}-[0-9]{2}$"
+    },
+    "census": {
+      "requeridos": ["geoid", "name", "population", "median_household_income", "particao", "fonte", "ingerido_em", "hash_linha", "seed"],
+      "tipos": {"population": "integer", "median_household_income": "number"},
+      "particao_regex": "^[0-9]{4}-[0-9]{2}$"
+    }
+  }
+}

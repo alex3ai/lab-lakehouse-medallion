@@ -1,0 +1,37 @@
+# DE-06 — Lakehouse medalhão (sandbox educacional)
+
+Esqueleto versionado bronze → prata → ouro com 3 ingestores a partir de
+fontes públicas licenciadas, contratos fail-closed e bateria de testes.
+Sandbox local: sem produção, sem PII, sem dado não-público.
+
+Derivado do charter DE-06 (projeto de aprendizagem, sem afiliação oficial
+com as fontes citadas). Status: experimento educacional, não produto.
+
+## Fontes (3, públicas)
+
+1. `nyc_tlc` — NYC TLC Trip Record Data (amostra).
+   https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
+   Espelho: https://registry.opendata.aws/nyc-tlc-trip-records-pds/
+2. `eia` — EIA Open Data (Electricity). https://www.eia.gov/opendata/
+3. `census` — U.S. Census Data. https://data.census.gov/
+
+Base legal: obra do governo US (federal/municipal aberta), domínio público
+nos EUA (17 U.S.C. § 105). Nenhum download integral: fixtures sintéticas
+mínimas em `fixtures/` representam o SHAPE das amostras; hashes em `SOURCES.md`.
+
+## Reprodução
+
+```bash
+python3 pipelines/backfill.py --fonte all --particao 2026-01 --seed 42
+python3 -m unittest discover -s tests -v
+python3 painel/gerar_painel.py --saida painel/frescura_completude.json
+```
+
+Seed fixo: `42`. Reprocessar a mesma partição gera saída byte-idêntica
+(verificado: 5/5 testes, hashes iguais entre execuções).
+
+## Evidência
+
+Bateria `tests/test_qualidade_idempotencia.py`: 5/5 OK (qualidade por camada
++ idempotência). Painel `painel/frescura_completude.json` é gerado localmente
+(não versionado). SLA: medido, nunca prometido.

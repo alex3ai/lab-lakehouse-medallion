@@ -1,0 +1,5 @@
+[
+  {"geoid": "36061", "name": "New York County, New York", "population": 800000, "median_household_income": 75000, "particao": "2026-01"},
+  {"geoid": "36047", "name": "Kings County, New York", "population": 1200000, "median_household_income": 68000, "particao": "2026-01"},
+  {"geoid": "36005", "name": "Bronx County, New York", "population": 900000, "median_household_income": 45000, "particao": "2026-01"}
+]

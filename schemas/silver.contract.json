@@ -1,0 +1,25 @@
+{
+  "camada": "prata",
+  "modo": "fail-closed",
+  "descricao": "Tipos normalizados, dedup por chave, sem nulo critico. Violacao bloqueia promocao.",
+  "tabelas": {
+    "nyc_tlc": {
+      "requeridos": ["tpep_pickup_datetime", "tpep_dropoff_datetime", "trip_distance", "fare_amount", "particao"],
+      "chave_natural": ["tpep_pickup_datetime", "tpep_dropoff_datetime", "trip_distance", "fare_amount"],
+      "regras": {"trip_distance": {"min": 0}, "fare_amount": {"min": 0}},
+      "nulos_proibidos": ["tpep_pickup_datetime", "tpep_dropoff_datetime", "trip_distance", "fare_amount"]
+    },
+    "eia": {
+      "requeridos": ["period", "respondent", "fueltype", "megawatthours", "particao"],
+      "chave_natural": ["period", "respondent", "fueltype"],
+      "regras": {"megawatthours": {"min": 0}},
+      "nulos_proibidos": ["period", "respondent", "fueltype", "megawatthours"]
+    },
+    "census": {
+      "requeridos": ["geoid", "name", "population", "median_household_income", "particao"],
+      "chave_natural": ["geoid"],
+      "regras": {"population": {"min": 0}, "median_household_income": {"min": 0}},
+      "nulos_proibidos": ["geoid", "population"]
+    }
+  }
+}
