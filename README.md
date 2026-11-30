@@ -15,8 +15,9 @@ Sandbox local: sem produção, sem PII, sem dado não-público. Status: experime
 3. `census` — U.S. Census Data. https://data.census.gov/
 
 Base legal: obra do governo US (federal/municipal aberta), domínio público
-nos EUA (17 U.S.C. § 105). Nenhum download integral: fixtures sintéticas
-mínimas em `fixtures/` representam o SHAPE das amostras; hashes em `SOURCES.md`.
+nos EUA (17 U.S.C. § 105). F1 (2026-11-30): `fixtures/` traz AMOSTRAS REAIS
+fatiadas (NYC 100 linhas, EIA 4, Census 3); backup sintético em
+`fixtures_sinteticas_backup/`; hashes em `SOURCES.md`.
 
 ## Reprodução
 

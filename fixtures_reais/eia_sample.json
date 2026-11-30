@@ -1,0 +1,30 @@
+[
+  {
+    "period": "2024-01",
+    "respondent": "US",
+    "fueltype": "COL",
+    "megawatthours": 75618000,
+    "particao": "2026-01"
+  },
+  {
+    "period": "2024-01",
+    "respondent": "US",
+    "fueltype": "NG",
+    "megawatthours": 161667000,
+    "particao": "2026-01"
+  },
+  {
+    "period": "2024-02",
+    "respondent": "US",
+    "fueltype": "COL",
+    "megawatthours": 44137000,
+    "particao": "2026-01"
+  },
+  {
+    "period": "2024-02",
+    "respondent": "US",
+    "fueltype": "NG",
+    "megawatthours": 131845000,
+    "particao": "2026-01"
+  }
+]

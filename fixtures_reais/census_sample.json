@@ -1,0 +1,23 @@
+[
+  {
+    "geoid": "36061",
+    "name": "New York County, New York",
+    "population": 1597451,
+    "median_household_income": 100869,
+    "particao": "2026-01"
+  },
+  {
+    "geoid": "36047",
+    "name": "Kings County, New York",
+    "population": 2561225,
+    "median_household_income": 76353,
+    "particao": "2026-01"
+  },
+  {
+    "geoid": "36005",
+    "name": "Bronx County, New York",
+    "population": 1356476,
+    "median_household_income": 46894,
+    "particao": "2026-01"
+  }
+]

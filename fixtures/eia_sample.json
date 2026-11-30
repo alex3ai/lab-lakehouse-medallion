@@ -1,6 +1,30 @@
 [
-  {"period": "2026-01-03", "respondent": "NYISO", "fueltype": "NG", "megawatthours": 12050, "particao": "2026-01"},
-  {"period": "2026-01-04", "respondent": "NYISO", "fueltype": "NG", "megawatthours": 11870, "particao": "2026-01"},
-  {"period": "2026-01-04", "respondent": "NYISO", "fueltype": "WND", "megawatthours": 2310, "particao": "2026-01"},
-  {"period": "2026-01-05", "respondent": "PJM", "fueltype": "NG", "megawatthours": 45200, "particao": "2026-01"}
+  {
+    "period": "2024-01",
+    "respondent": "US",
+    "fueltype": "COL",
+    "megawatthours": 75618000,
+    "particao": "2026-01"
+  },
+  {
+    "period": "2024-01",
+    "respondent": "US",
+    "fueltype": "NG",
+    "megawatthours": 161667000,
+    "particao": "2026-01"
+  },
+  {
+    "period": "2024-02",
+    "respondent": "US",
+    "fueltype": "COL",
+    "megawatthours": 44137000,
+    "particao": "2026-01"
+  },
+  {
+    "period": "2024-02",
+    "respondent": "US",
+    "fueltype": "NG",
+    "megawatthours": 131845000,
+    "particao": "2026-01"
+  }
 ]
