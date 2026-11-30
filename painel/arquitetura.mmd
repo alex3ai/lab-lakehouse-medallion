@@ -1,0 +1,7 @@
+flowchart LR
+    NYC["NYC TLC - 100 linhas reais"] --> BRONZE["Bronze - raw + metadados"]
+    EIA["EIA Table 1.1 - 4 linhas reais"] --> BRONZE
+    CEN["Census bulk - 3 linhas reais"] --> BRONZE
+    BRONZE --> PRATA["Prata - limpa e sem nulo critico"]
+    PRATA --> OURO["Ouro - agregados por particao"]
+    OURO --> PAINEL["Painel - frescura e completude"]
